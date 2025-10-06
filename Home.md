@@ -27,3 +27,13 @@ javac -h include SampleRand.java
 
 * JAR 실행 
 * java -Djava.library.path=. -cp SampleRand.jar SampleRand
+
+
+####### Maven 실행
+* compile: mvn compile
+* test: mvn test
+* run: mvn exec:java
+
+
+
+
