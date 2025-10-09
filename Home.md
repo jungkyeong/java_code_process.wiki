@@ -28,6 +28,8 @@ javac -h include SampleRand.java
 * JAR 실행 
 * java -Djava.library.path=. -cp SampleRand.jar SampleRand
 
+* (maven 컴파일 시, java class 파일은 target/classes/ 경로에 있음)
+
 
 ####### Maven 실행
 * compile: mvn compile
