@@ -20,7 +20,7 @@ javac -h include SampleRand.java
 * export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
 * echo $JAVA_HOME
 
-####### JAR 변환
+#### JAR 변환
 
 * JAR 생성
 * jar cvf SampleRand.jar SampleRand.class
@@ -31,7 +31,7 @@ javac -h include SampleRand.java
 * (maven 컴파일 시, java class 파일은 target/classes/ 경로에 있음)
 
 
-####### Maven 실행
+#### Maven 실행
 * compile: mvn compile
 * test: mvn test
 * run: mvn exec:java
