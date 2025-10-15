@@ -36,6 +36,7 @@ javac -h include SampleRand.java
 * test: mvn test
 * run: mvn exec:java
 * clean: mvn clean
+* jar build: mvn package
 
 
 
