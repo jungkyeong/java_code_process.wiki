@@ -30,6 +30,8 @@ javac -h include SampleRand.java
 
 * (maven 컴파일 시, java class 파일은 target/classes/ 경로에 있음)
 
+* 아니면 Maven에서 실행 mvn package
+
 
 #### Maven 실행
 * compile: mvn compile
