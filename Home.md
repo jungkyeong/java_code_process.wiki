@@ -35,6 +35,7 @@ javac -h include SampleRand.java
 
 #### Maven 실행
 * compile: mvn compile
+* test 폴더 컴파일: mvn clean test-compile
 * test: mvn test
 * run: mvn exec:java
 * clean: mvn clean
